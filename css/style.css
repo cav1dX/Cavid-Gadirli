@@ -1,0 +1,726 @@
+/* .public-sans-<uniquifier> {
+  font-family: "Public Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} 
+  
+
+
+.raleway-<uniquifier> {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
+.nunito-sans-<uniquifier> {
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100,
+    "YTLC" 500;
+}
+
+.overpass-<uniquifier> {
+  font-family: "Overpass", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.poppins-thin {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.poppins-extralight {
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.poppins-light {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-medium {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.poppins-extrabold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.poppins-black {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.poppins-thin-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.poppins-extralight-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.poppins-light-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.poppins-regular-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.poppins-medium-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.poppins-semibold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.poppins-bold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.poppins-extrabold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.poppins-black-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+  */
+
+
+
+
+
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgb(0, 0, 113);
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+
+header h1 {
+    font-size: 18px;
+    color: #ffff;
+    text-align: center;
+    padding: 20px;
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    margin: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    padding: 15px;
+    display: flex;
+    justify-content: space-evenly;
+    border: 1px solid #D1D1D1;
+    background-color: #F9F9F9;
+    accent-color: #000000;
+    motion-offset: 0px 4px;
+    stroke-opacity: 0.25;   
+}
+
+a {
+    text-decoration: none;
+    font-family: "Overpass", sans-serif;
+    font-size: 20px;
+    color: #251272;
+}
+
+.FirstP {
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 50px;
+}
+
+.LastP {
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 50px;
+}
+
+.FirstP > img {
+    height: 460px;
+    border-radius:  30px ;
+}
+
+.MainP {
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 50px;
+}
+
+.MainP > img {
+    height: 500px;
+    border-radius:  30px ;
+}
+
+
+
+.ContactP {
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.ContactP > img {
+    height: 500px;
+    border-radius:  30px ;
+}
+
+
+
+.aboutMe > p, ol > li {
+    font-size: 20px;
+    font-family: "Nunito Sans", sans-serif;
+
+}
+
+.aboutMe ol > li {
+    font-size: 20px;
+    font-family: "Public Sans", sans-serif;
+    color: #313131;
+    padding: 10px;
+}
+
+.aboutMe {
+    width: 40%;
+}
+
+.Des > p {
+    font-size: 20px;
+    font-family: "Nunito Sans", sans-serif;
+    color: #251272;
+}
+
+.par1, .par2 > p {
+    font-size: 20px;
+    font-family: "Public Sans", sans-serif;
+    color: #313131;
+}
+
+
+
+.aboutMe > h1 {
+    font-size: 30px;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+    color: #b1b1b1;
+}
+
+.fell > h1 {
+    font-size: 30px;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+    color: #b1b1b1;
+}
+
+.fell {
+  margin-bottom: 50px;
+}
+
+.AllTime > h1 {
+    font-size: 30px;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+    color: #b1b1b1;
+}
+
+
+.FirstP, .MainP, .SecondP, .LastP {
+    scroll-margin-top: 50px; 
+}
+
+
+
+
+.par1 > h2 {
+    font-size: 20px;
+    font-family: "Public Sans", sans-serif;
+    font-weight: bold;
+    color: #000000;
+}
+
+
+  .par2 > h3 {
+
+      font-size: 20px;
+    font-family: "Public Sans", sans-serif;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 5px;
+  }
+
+  .par2 > span {
+    font-size: 16px;
+    font-family: "Public Sans", sans-serif;
+    color: #000000;
+    padding-top: 0;
+  
+  }
+
+  .par2 {
+    display: flex;
+    flex-direction: column;
+     gap: 10px;
+     padding-top: 20px;
+  }
+
+.AllTime {
+    
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+
+.card-container {
+  display: flex;
+  gap: 10%;
+  margin-top: 3%;
+  justify-content: center;
+  padding: 20px;
+  background-color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+
+.book-card {
+  width: 380px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+
+.card-image-wrap {
+  width: 100%;
+  height: 220px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+  border-radius: 10px;
+}
+
+
+.card-row {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+
+.title-row {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  color: #1a0dab;
+}
+
+.title-row .label {
+  color: #777777;
+}
+
+.title-row .value {
+  font-weight: bold;
+  flex-grow: 1;
+}
+
+.title-row > span {
+  display: flex;
+  justify-content: end;
+  font-family: "Public Sans", sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+
+.author-row {
+  margin-top: 15px;
+  background-color: #1e126b;
+  color: #ffffff;
+  border: 1px solid #cccccc;
+}
+
+.author-row .label {
+  color: #a5a1d4;
+  width: 60px;
+}
+
+.author-row .value {
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  flex-grow: 1;
+  display: flex;
+  justify-content: end;
+}
+
+footer h1 {
+    font-size: 2.5em;
+    color: #ffff;
+    text-align: center;
+    padding: 20px;
+    font-size: 18px;
+    background-color: rgb(0, 0, 113);
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    margin: 0;
+}
+
+footer {
+    bottom: 0;
+}
+
+footer span {
+  font-size: 20px;
+}
+
+
+.top-btn > img {
+  transform: scaleY(-1);
+}
+
+img {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+
+/* --- КРУГЛЫЙ ДЖОЙСТИК НАВИГАЦИИ --- */
+.nav-joystick {
+    position: fixed;
+    bottom: 30px;      /* Отступ от нижнего края экрана */
+    right: 30px;       /* Отступ от правого края экрана */
+    display: flex;
+    gap: 15px;         /* Расстояние между кнопками */
+    z-index: 1000;     /* Всегда поверх остального контента */
+}
+
+/* Общие стили для обеих круглых кнопок */
+.joy-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; /* Превращаем в идеальный круг */
+    background-color: rgba(255, 255, 255, 0.9); /* Красивый полупрозрачный белый */
+    color: #333;        /* Цвет стрелок */
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15); /* Объемная мягкая тень */
+    transition: all 0.3s ease;
+}
+
+/* Эффект при наведении мышки на ПК */
+.joy-btn:hover {
+    background-color: #ffffff;
+    transform: translateY(-3px); /* Кнопка слегка приподнимается */
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Эффект при активном клике (нажатии) */
+.joy-btn:active {
+    transform: translateY(1px);
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+
+
+  h1 {
+    font-size: 20px;
+  }
+
+  .FirstP > img {
+    height: fit-content;
+    max-width: 100%;
+    border-radius: 0;
+  }
+
+  .par2 {
+    align-items: center;
+  }
+
+  .FirstP {
+    padding: 0;
+  
+  }
+
+  .FirstP, .MainP, .ContactP {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+
+
+  .MainP > img {
+    height: fit-content;
+    max-width: 100%;
+    border-radius: 0;
+  }
+
+  
+  .ContactP > img {
+    height: fit-content;
+    max-width: 100%;
+    border-radius: 0;
+  }
+
+  .aboutMe {
+    width: 100%;
+    padding: 0 20px;  
+    box-sizing: border-box;
+  }
+
+  .card-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .book-card {
+    width: 100%;
+  }
+
+
+
+
+    .nav-joystick {
+        bottom: 20px;
+        right: 20px;
+        gap: 10px;
+    }
+    
+    .joy-btn {
+        width: 50px;  
+        height: 50px;
+    }
+
+
+    nav > a {
+        font-size: 16px;
+    }
+
+    .Des > p, ol > li {
+        font-size: 16px;
+    }
+
+    .aboutMe > h1 {
+        font-size: 21px;
+    }
+
+    .par1  {
+        font-size: 16px;
+    }
+
+    .par2 > p {
+        font-size: 16px;
+    }
+
+    .par2 {
+      padding-top: 0;
+    }
+
+    .LastP, .FirstP {
+        font-size: 16px;
+    }
+
+     .fell > h1 {
+        font-size: 21px;
+    }
+
+    .LastP {
+      text-align: center;
+      padding-top: 20px;
+      display: block;
+    }
+
+     .AllTime > h1 {
+        font-size: 21px;
+    }
+
+    footer h1 {
+        font-size: 16px;
+    }
+    
+footer {
+  position: relative;
+  bottom: 0;
+  margin-top: 0;
+}
+
+.ContactP {
+  display: flex;
+  justify-content: space-evenly;
+  padding-top: 50px;
+  padding-bottom: 0;
+}
+
+
+}
+
+
+/* Контейнер-маска для карусели */
+.card-container {
+  position: relative;
+  max-width: 1200px; 
+  margin: 3% auto 0 auto;
+  overflow: hidden; /* Прячет всё, что выходит за пределы видимой ленты */
+  padding: 20px 13px;
+  background-color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  
+  /* НАДЕЖНАЯ ФИКСАЦИЯ: гарантируем, что под каруселью будет место */
+  display: block; 
+  clear: both; 
+}
+
+/* Лента с карточками */
+.card-track {
+  display: flex;
+  gap: 30px; 
+  transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: transform;
+}
+
+/* Карточки книг */
+.book-card {
+  width: 350px;
+  flex-shrink: 0; 
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  background: #ffffff; /* Чтобы текст снизу не просвечивал сквозь карточку */
+}
+
+
+
+/* Для секции "My All Time PROJECTS" */
+.SecondP {
+  scroll-margin-top: 50px;
+  display: block;
+  position: relative;
+}
+
+#preloader {
+  position: fixed;
+  inset: 0;
+  background: #0f1115;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99999;
+  overflow: hidden;
+}
+
+.loader-logo {
+  display: flex;
+  align-items: center;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+}
+
+.loader-logo span {
+  opacity: 0;
+  transform: scale(0);
+  font-size: 7rem;
+}
+
+.loader-x {
+  font-size: 13rem !important;
+  margin-left: 15px;
+  transform-origin: center;
+}
+
+#site-content {
+  opacity: 0;
+}
+
+
+@media (max-width: 768px) {
+  .loader-logo span {
+    font-size: 3rem;
+  }
+
+  .loader-x {
+    font-size: 6rem !important;
+    margin-left: 10px;
+  }
+}
